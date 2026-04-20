@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Wafi 👋
 
-<!--
-**wafijasli/wafijasli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Interested in retail systems & operations  
+🛠️ Exploring tech, automation, and practical solutions  
+📈 Currently learning and building step by step  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+- Learning in project management as s retail software provider staff
+- Learning basic programming & system logic
+- Learning on retails management tools
+
+---
+
+## 🧰 Skills (Learning)
+- Excel / Spreadsheets / Project Management
+- Retail Systems (POS, inventory)
+- Basic Programming (beginner)
+
+---
+
+## 📌 Projects
+- Coming soon...
+
+---
+
+## 📫 Connect with me
+- Email: fiwawafi23@gmail.com
